@@ -1,0 +1,23 @@
+﻿@*
+    COMENTARIOS RAZOR
+*@
+<h1>Código Razor</h1>
+@{
+    //ESTO ES CODIGO C#
+    int valor = 14;
+    string dato = "Hoy es juernes!!!";
+    valor += 1;
+    dato += " y mañana viernes...";
+}
+<h2 style="color: blue">Variables @dato, @valor</h2>
+
+@if(valor > 0)
+{
+    dato = "POSITIVO";
+    <h2 style="color: green">@dato</h2>
+}
+else
+{
+    dato = "NEGATIVO";
+    <h2 style="color: red">@dato</h2>
+}

@@ -1,0 +1,14 @@
+﻿<h1>Menú información</h1>
+<ul>
+    <li>
+        <a asp-controller="Informacion" asp-action="VistaControladorGet">
+            Controlador --> Vista
+        </a>
+    </li>
+    <li>
+        @Html.ActionLink("Vista Controlador GET", "VistaControladorGet", "Informacion", new { saludo = "Hola caracola", year = 2026 })
+    </li>
+    <li>
+        <a asp-controller="Informacion" asp-action="VistaControllerPost">Vista Controller POST</a>
+    </li>
+</ul>

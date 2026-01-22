@@ -1,0 +1,15 @@
+﻿@model Persona
+
+<h1 style="color: blue">Controlador --> View Model</h1>
+
+@if(Model != null)
+{
+    <h2>
+        @Model.Nombre, @Model.Email, @Model.Edad
+    </h2>
+}
+else
+{
+    <h2 style="color:red">No he recibido Model</h2>
+}
+
